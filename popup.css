@@ -1,0 +1,14 @@
+body { width: 340px; max-height: 560px; overflow-y: auto; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; color: #1f2937; }
+h1 { font-size: 16px; margin: 0 0 8px; }
+form { display: flex; gap: 6px; }
+input { flex: 1; padding: 5px 8px; border: 1px solid #d1d5db; border-radius: 6px; min-width: 0; }
+button { padding: 5px 10px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+button.link { background: none; color: #6b7280; padding: 0 4px; }
+button.link:hover { color: #dc2626; }
+.list { border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; margin-top: 10px; }
+.list-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.list-head strong { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sites { list-style: none; margin: 6px 0 0; padding: 0; max-height: 140px; overflow-y: auto; }
+.sites li { display: flex; justify-content: space-between; padding: 2px 0; }
+.count { color: #6b7280; font-size: 12px; }
+.err { color: #dc2626; font-size: 12px; margin-top: 4px; min-height: 0; }
